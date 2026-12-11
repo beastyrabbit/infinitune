@@ -10,11 +10,11 @@
 	},
 	"dependencies": {
 		"@infinitune/shared": "workspace:*",
-		"@sentry/node": "^11.9.0",
-		"ws": "^8.23.0"
+		"@sentry/node": "^11.24.0",
+		"ws": "^8.23.1"
 	},
 	"devDependencies": {
-		"@types/node": "^26.6.6",
+		"@types/node": "^26.6.11",
 		"@types/ws": "^8.18.2",
 		"tsx": "^4.23.15",
 		"typescript": "^5.9.3"
